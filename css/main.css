@@ -1649,3 +1649,168 @@ footer > p {
 
 
 
+
+/* ==================== БУРГЕР-МЕНЮ И ЛОГОТИП (добавлено Claude) ==================== */
+
+/* на компьютере бургер не виден */
+.burger {
+    display: none;
+}
+
+/* ---------- Планшеты и телефоны (до 1024px): меню прячется в бургер ---------- */
+@media (max-width: 1024px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    header .logo {
+        max-width: 200px;
+        height: auto;
+    }
+
+    .burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 36px;
+        height: 26px;
+        padding: 0;
+        background: none;
+        border: 0;
+        cursor: pointer;
+    }
+
+    .burger span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background: #fff;
+        border-radius: 3px;
+        transition: all 300ms ease;
+    }
+
+    /* три полоски превращаются в крестик */
+    header.open .burger span:nth-child(1) {
+        transform: translateY(11.5px) rotate(45deg);
+    }
+
+    header.open .burger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    header.open .burger span:nth-child(3) {
+        transform: translateY(-11.5px) rotate(-45deg);
+    }
+
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    header.open nav {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding: 20px 0;
+    }
+
+    header nav ul li.active::after {
+        left: 0;
+        top: 5px;
+        margin: 0 auto;
+    }
+
+    header nav ul li.btn {
+        margin-top: 10px;
+    }
+}
+
+/* ---------- Телефоны (до 768px): логотип меньше ---------- */
+@media (max-width: 768px) {
+    header .logo, footer .logo {
+        max-width: 150px;
+        height: auto;
+    }
+}
+
+/* ---------- Маленькие телефоны (до 480px) ---------- */
+@media (max-width: 480px) {
+    header .logo {
+        max-width: 120px;
+    }
+}
+
+/* ==================== ДОРАБОТКИ RESPONSIVE (добавлено Claude) ==================== */
+
+@media (max-width: 1024px) {
+    /* видео в Portfolio чуть затемняется, чтобы логотип и текст были на переднем плане */
+    .portfolio-hero::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    .portfolio-hero .portfolio {
+        padding: 60px 5vw;
+    }
+
+    /* картинки игр на главной не вылезают за экран */
+    .trending .games .block > img {
+        padding-right: 0;
+        box-sizing: border-box;
+    }
+
+    /* блок игры на About не шире экрана */
+    .gamer .game {
+        box-sizing: border-box;
+        padding: 30px 0;
+    }
+
+    /* список на Portfolio не уезжает вправо */
+    .vow li {
+        left: 0;
+    }
+
+    .vow ul {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .portfolio h1 {
+        font-size: 26px;
+    }
+
+    .portfolio-hero .portfolio p {
+        padding: 20px 0;
+    }
+
+    .portfolio .btn {
+        margin-top: 10px;
+    }
+
+    .number h2, .comments h2, .news-heeader h2, .team h2, .work h2 {
+        font-size: 24px;
+    }
+
+    .shadow .block h1, .blood .block h1, .ghost .block h1 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 1024px) {
+    /* поле Message в форме контактов остаётся высоким */
+    .feedback form textarea {
+        height: 160px;
+    }
+}
