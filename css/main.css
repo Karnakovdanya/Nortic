@@ -1092,5 +1092,560 @@ footer > p {
 }
 
 
+/* ---------- ---------- ---------- ---------- ---------- ---------- ---------- ---------- ---------- ---------- */
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+/* ---------- Ноутбуки (до 1550px) ---------- */
+@media (max-width: 1550px) {
+    .container {
+        width: 92%;
+        max-width: 1500px;
+    }
+
+    .big-text {
+        width: 92%;
+        max-width: 1000px;
+    }
+
+    .hero img {
+        width: 55%;
+        top: 0;
+        right: 0;
+    }
+
+    .hero-contacts p {
+        width: 90%;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* ---------- Планшеты (до 1024px) ---------- */
+@media (max-width: 1024px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /* шапка */
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    header nav {
+        float: none;
+        width: 100%;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        gap: 15px 25px;
+        align-items: center;
+    }
+
+    /* главный блок */
+    .hero--info {
+        width: 100%;
+    }
+
+    .hero--info h1 {
+        font-size: 48px;
+    }
+
+    .hero--info p {
+        width: auto;
+        margin: 40px 0;
+    }
+
+    .hero img {
+        position: static;
+        display: block;
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    /* игры */
+    .trending {
+        padding-top: 60px;
+    }
+
+    .trending .games {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        padding: 60px 0;
+    }
+
+    .trending .games .block {
+        width: 45%;
+    }
+
+    .trending .games .block > img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .big-text {
+        font-size: 32px;
+    }
+
+    .banner {
+        padding: 40px 0;
+    }
+
+    .banner h3, .banner p {
+        width: auto;
+    }
+
+    /* фон с fixed плохо работает на мобилках */
+    .features, .page-about, .wrapper-cover {
+        background-attachment: scroll;
+    }
+
+    .features {
+        padding: 50px 0;
+    }
+
+    .features .info .block {
+        width: 40%;
+    }
+
+    /* проекты */
+    .projects .images {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .projects .images img {
+        width: 45%;
+        height: 220px;
+    }
+
+    /* подписка */
+    .email .block {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        width: auto;
+        padding: 30px 5%;
+    }
+
+    .email .block p {
+        width: auto;
+    }
+
+    .email .block input {
+        width: 100%;
+        right: 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .email .block button {
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    /* about */
+    .page-about {
+        padding: 50px 30px;
+    }
+
+    .page-about h1 {
+        font-size: 48px;
+        width: auto;
+        padding: 40px 0;
+    }
+
+    .page-about p {
+        width: auto;
+        font-size: 22px;
+        padding-bottom: 50px;
+    }
+
+    .hero-about {
+        flex-direction: column;
+    }
+
+    .hero-about img {
+        width: 100%;
+        margin: 30px 0;
+    }
+
+    .hero-about .info {
+        width: auto;
+    }
+
+    .hero-about ul {
+        left: 0;
+        padding-left: 25px;
+    }
+
+    .work .blocks {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .work .blocks .block {
+        width: 48%;
+        box-sizing: border-box;
+    }
+
+    .gamer .game {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .game .game-info {
+        width: auto;
+        padding: 40px 0;
+    }
+
+    .gamer .game img {
+        max-width: 100%;
+    }
+
+    .team .blockss {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .team .blockss .founder {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
+    /* контакты */
+    .feedback form {
+        width: 90%;
+    }
+
+    .feedback form input, .feedback form textarea {
+        box-sizing: border-box;
+        height: auto;
+    }
+
+    /* футер */
+    footer .blocks {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    footer .blocks p {
+        width: auto;
+        max-width: 450px;
+    }
+
+    /* портфолио */
+    .portfolio .logo {
+        height: 200px;
+    }
+
+    .about-game {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-game img {
+        width: 90%;
+        right: 0;
+    }
+
+    .vow {
+        width: 90%;
+        left: 0;
+    }
+
+    .number .block {
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .block .clients + .clients::before {
+        display: none;
+    }
+
+    .shadow, .blood, .ghost {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding: 50px 0;
+    }
+
+    .shadow img, .blood img, .ghost img {
+        width: 80%;
+    }
+
+    .shadow .block, .blood .block, .ghost .block {
+        width: 90%;
+    }
+
+    .block-com {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* новости */
+    .news-heeader h3 {
+        width: 90%;
+    }
+
+    .news {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .img-wrapper {
+        width: 100%;
+        max-width: 730px;
+        height: 350px;
+        box-sizing: border-box;
+    }
+}
+
+/* ---------- Телефоны (до 768px) ---------- */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    header .logo {
+        max-width: 180px;
+    }
+
+    header nav ul {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    header nav ul li.btn a {
+        padding: 10px 20px;
+    }
+
+    header nav ul li.active::after {
+        left: 0;
+        top: 5px;
+    }
+
+    .hero--info {
+        padding-top: 30px;
+    }
+
+    .hero--info h1 {
+        font-size: 34px;
+        margin: 20px 0;
+    }
+
+    .hero--info p {
+        margin: 25px 0;
+    }
+
+    .trending h3 {
+        font-size: 28px;
+    }
+
+    .trending .see-all {
+        float: none;
+        display: inline-block;
+        margin-bottom: 20px;
+        padding: 15px 20px;
+    }
+
+    .trending .games {
+        padding: 40px 0;
+    }
+
+    .trending .games .block {
+        width: 100%;
+    }
+
+    .trending .games .block > img {
+        height: 350px;
+    }
+
+    .big-text {
+        font-size: 24px;
+        padding: 30px 0;
+    }
+
+    .features h3, .projects h3, .email h3 {
+        font-size: 26px;
+    }
+
+    .features .container > p {
+        margin-bottom: 40px;
+    }
+
+    .features .info .block {
+        width: 45%;
+        margin: 15px 2%;
+    }
+
+    .projects .images img {
+        width: 100%;
+    }
+
+    .email .block h4 {
+        font-size: 26px;
+    }
+
+    .page-about {
+        padding: 30px 15px;
+        border-radius: 20px;
+    }
+
+    .page-about h1 {
+        font-size: 34px;
+    }
+
+    .page-about p {
+        font-size: 18px;
+        padding-bottom: 40px;
+    }
+
+    .work .blocks .block,
+    .team .blockss .founder {
+        width: 100%;
+    }
+
+    .game .game-info h2 {
+        font-size: 28px;
+    }
+
+    .hero-contacts h1 {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+
+    .feedback {
+        padding: 50px 0;
+    }
+
+    .feedback form {
+        margin: 40px auto;
+    }
+
+    .feedback form .inline {
+        flex-direction: column;
+    }
+
+    .feedback form .inline > div {
+        width: 100%;
+    }
+
+    .feedback form input, .feedback form textarea {
+        font-size: 18px;
+    }
+
+    .feedback form button {
+        float: none;
+        width: 100%;
+    }
+
+    footer .blocks {
+        flex-direction: column;
+    }
+
+    .portfolio-hero {
+        min-height: 70vh;
+    }
+
+    .portfolio .logo {
+        height: 150px;
+    }
+
+    .number .block {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .block img {
+        height: 70px;
+    }
+
+    .shadow img, .blood img, .ghost img {
+        width: 100%;
+    }
+
+    .t-head {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .t-head .avatar {
+        width: 60px;
+        height: 60px;
+        flex: 0 0 60px;
+    }
+
+    .t-rating {
+        margin-left: 0;
+    }
+
+    .t-text {
+        margin: 0 15px 15px 15px;
+    }
+
+    .img-wrapper {
+        height: 250px;
+    }
+
+    /* на телефоне нет hover, поэтому текст новости показываем сразу */
+    .img-wrapper .content {
+        opacity: 1;
+    }
+
+    .new .content h2 {
+        width: 90%;
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+
+    .new .content h4 {
+        margin-left: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+/* ---------- Маленькие телефоны (до 480px) ---------- */
+@media (max-width: 480px) {
+    header nav ul {
+        font-size: 15px;
+    }
+
+    .hero--info h1, .page-about h1 {
+        font-size: 28px;
+    }
+
+    .trending .games .block > img {
+        height: 300px;
+    }
+
+    .big-text {
+        font-size: 20px;
+    }
+
+    .features .info .block {
+        width: 100%;
+    }
+
+    .projects .images img {
+        height: 200px;
+    }
+
+    .img-wrapper {
+        height: 220px;
+    }
+}
+
 
 
